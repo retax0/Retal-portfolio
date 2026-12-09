@@ -29,5 +29,7 @@ button:hover { background-color: #0f1d35; }
 .form-errors, .form-success { border-radius: 8px; padding: 15px; margin-top: 20px; }
 .form-errors { background: #fff0f0; color: #8b1e1e; border: 1px solid #d9534f; }
 .form-success { background: #edf8f0; color: #205c35; border: 1px solid #70b783; }
+header .cv-button { display: inline-block; margin-top: 15px; background-color: #fff; color: #172b4d; padding: 10px 22px; border-radius: 5px; font-weight: bold; }
+header .cv-button:hover { background-color: #e8edf5; color: #172b4d; text-decoration: none; }
 footer { text-align: center; background-color: #172b4d; color: #fff; padding: 20px; margin-top: 20px; }
 @media (max-width: 700px) { header { padding: 35px 15px; } header h1 { font-size: 28px; } main { padding: 20px 12px; } section { padding: 18px; } table { display: block; overflow-x: auto; white-space: nowrap; } }
