@@ -792,6 +792,16 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                 </a>
 
+                or
+
+                <a href="https://x.com/MakkawiRetal"
+
+                   target="_blank" rel="noopener noreferrer">
+
+                    X (@MakkawiRetal)
+
+                </a>,
+
                 or email me at:
 
                 <strong>
