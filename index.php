@@ -183,6 +183,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <p>Interested in Cybersecurity, Networking, Programming, and SOC Operations.</p>
 
+        <!-- Download link for the CV (PDF stored in this repository) -->
+
+        <p><a class="cv-button" href="Retal_Makkawi_CV%20.pdf" target="_blank" rel="noopener noreferrer" download>Download CV</a></p>
+
     </header>
 
     <main>
