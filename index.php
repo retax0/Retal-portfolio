@@ -27,7 +27,10 @@ $skills = [
     "Robotics",
     "Linux",
     "Binary Exploitation (Pwn)",
-    "Cybersecurity Tools"
+    "Cybersecurity Tools",
+    "Splunk & SPL (SIEM)",
+    "Capture The Flag (CTF)",
+    "Python (pandas, scikit-learn)"
 ];
 
 // Store coursework in an array of associative arrays.
@@ -54,7 +57,16 @@ $courses = [
     ["name" => "Digital Operations Training Program", "focus" => "Tarmiz Association — 10 Practical Training Hours (Oct 2026)", "status" => "Completed", "url" => "https://drive.google.com/file/d/1yOhJ9P6JsSp5DBv8ooY3RbtJ4_TaoYp-/view?usp=sharing"],
     ["name" => "Drone Foundations Bootcamp – Summit Track", "focus" => "Tuwaiq Club (Tuwaiq Academy) — Umm Al-Qura University", "status" => "Completed", "url" => "https://drive.google.com/file/d/1VSExEnrhI_qGZD9Nl-o7fpffsjRkNlSQ/view?usp=sharing"],
         ["name" => "Cyber Crisis Management Workshop", "focus" => "TU Cybersecurity Club & Tuwaiq Club (Oct 2026)", "status" => "Attended", "url" => "https://drive.google.com/file/d/1iPs4UiSHF_Uy5rNMLYqH1C8FpS4ts4Ra/view?usp=sharing"],
-    ["name" => "Imagine Cup Junior – Introductory Session", "focus" => "Ministry of Education — 2 Training Hours", "status" => "Attended", "url" => "https://drive.google.com/file/d/1xkpc9XEdTExXZs7z8PF41pIHHJE_705j/view?usp=sharing"]
+    ["name" => "Imagine Cup Junior – Introductory Session", "focus" => "Ministry of Education — 2 Training Hours", "status" => "Attended", "url" => "https://drive.google.com/file/d/1xkpc9XEdTExXZs7z8PF41pIHHJE_705j/view?usp=sharing"],
+    ["name" => "Certificate of Appreciation – Splunk Bootcamp Instructor", "focus" => "Ctrl+A Bootcamps — UQU College of Computing (Nov 2026)", "status" => "Completed", "url" => "https://x.com/MakkawiRetal/status/2129979607197618309"],
+    ["name" => "System Hacking Bootcamp", "focus" => "Nmap, Metasploit, Linux & Boot2Root — 4 Days (Dec 2026)", "status" => "Accepted", "url" => "https://x.com/MakkawiRetal/status/2128178542126993719"],
+    ["name" => "Cryptography Camp", "focus" => "Tuwaiq Club × UQU Computer Club — Cybersecurity Week (Nov 2026)", "status" => "Participated", "url" => "https://x.com/MakkawiRetal/status/2127133272497070388"],
+    ["name" => "Anatomy of a Cyber Attack Workshop", "focus" => "UQU Computer Club & Tuwaiq Club — Cybersecurity Week (Nov 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2126816193679851810"],
+    ["name" => "Build Your Game in 60 Minutes Workshop", "focus" => "UQU Video Games Club — Wadi Makkah (Nov 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2127185682305073185"],
+    ["name" => "Impact of AI on Jobs Workshop", "focus" => "SDAIA × Umm Al-Qura University — Year of AI 2026 (Nov 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2123837057323630951"],
+    ["name" => "Company Visit – Rakaya", "focus" => "Project vs. Product — UQU Computer Club (Nov 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2122768482978918823"],
+    ["name" => "Eye of Artificial Intelligence Workshop", "focus" => "Robotics & AI Club — Umm Al-Qura University (Oct 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2108671247697781017"],
+    ["name" => "Cybersecurity Workshop – Najran University", "focus" => "Cybersecurity Club, Najran University (Oct 2026)", "status" => "Attended", "url" => "https://x.com/MakkawiRetal/status/2107110316270334402"]
 ];
 
 // A function that returns a greeting.
@@ -267,6 +279,139 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                     <strong>
 
+                        <a href="https://x.com/MakkawiRetal/status/2130244136133386497"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            Accepted - KAUST Academy Summer Cybersecurity Program
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Accepted into the KAUST Academy summer cybersecurity program through the Cybersecurity Department at Umm Al-Qura University (Dec 2026).
+
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>
+
+                        <a href="https://x.com/MakkawiRetal/status/2129987479046602776"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            Finalist &amp; Team Lead - IS CyberNext 2026 (HIVEBREAK)
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Led team HIVEBREAK, a system that detects covert coordination channels between AI agents and stops them with a kill switch. Selected among the 14 projects in the Final Pitches, out of 400+ projects and 1,200+ participants (Dec 2026).
+
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>
+
+                        <a href="https://x.com/MakkawiRetal/status/2126082500350898213"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            Instructor - System Monitoring &amp; Event Analysis (Splunk) Bootcamp
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Designed and delivered a 3-day Splunk bootcamp in the Ctrl+A Bootcamps series (UQU Computer Club &amp; Tuwaiq Club, 24&ndash;26 Nov 2026): SPL searches, attack investigation, dashboards and alerts, ending with a CTF on my own CTFd server (12 challenges). Recognized with a certificate of appreciation from the College of Computing.
+
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>
+
+                        <a href="https://x.com/MakkawiRetal/status/2115374588406214920"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            1st Place - CTF Challenge, CyberOps Bootcamp (Tarmiz)
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Won first place in the Capture The Flag challenge at the end of the Tarmiz Digital Operations (CyberOps) bootcamp (Oct 2026).
+
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>
+
+                        <a href="https://x.com/MakkawiRetal/status/2121164697495912834"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            5th Place - HACKWAVE 2 CTF (University of Jeddah)
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Placed 5th with team Ryxpl0it, solving 12 challenges for 3,000 points (Nov 2026).
+
+                    </p>
+
+                </li>
+
+                <li>
+
+                    <strong>
+
+                        <a href="https://x.com/MakkawiRetal/status/2106288487091626213"
+
+                           target="_blank" rel="noopener noreferrer">
+
+                            7th Place out of 30 Teams - NCA Cybersecurity Challenge
+
+                        </a>
+
+                    </strong>
+
+                    <p>
+
+                        Placed 7th out of 30 teams in my first CTF competition, the Cybersecurity Challenge held by the National Cybersecurity Academy in Riyadh (Sep 2026).
+
+                    </p>
+
+                </li>
+
+
+                <li>
+
+                    <strong>
+
                         <a href="https://drive.google.com/file/d/1709_Ij8M5PXCub_L6piXOS9DYux4V6lS/view?usp=sharing"
 
                            target="_blank">
@@ -279,7 +424,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                     <p>
 
-                        Achieved third place in the Global Robotics Challenge with my team RoboDrift.
+                        Achieved third place worldwide in the Global Robotics Challenge (Line Racer &ndash; Adult) with my team RoboDrift, and was honored by the President of Umm Al-Qura University.
 
                     </p>
 
@@ -551,6 +696,38 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                 </li>
              </ol>
+        </section>
+
+                <!-- ===== LEADERSHIP & VOLUNTEERING: talks, booths and club roles ===== -->
+
+        <section id="leadership">
+
+            <h2>Leadership &amp; Volunteering</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://x.com/MakkawiRetal/status/2119842702452031823" target="_blank" rel="noopener noreferrer">Scientific Committee Member</a> &ndash; UQU Computer Club; selected as one of the club's Stars of the Month.
+                </li>
+
+                <li>
+                    <a href="https://x.com/MakkawiRetal/status/2110355338864046099" target="_blank" rel="noopener noreferrer">Forum Speaker</a> &ndash; Spoke on behalf of Tuwaiq Club, the Engineering &amp; Architecture Club and the Computer Club at the UQU Mental Health Forum 2026 (Oct 2026).
+                </li>
+
+                <li>
+                    <a href="https://x.com/MakkawiRetal/status/2122969251304898612" target="_blank" rel="noopener noreferrer">Smart Sustainable Cities Security Booth</a> &ndash; Presented the booth at the UQU Cybersecurity Exhibition in collaboration with Ehtimam Association (Nov 2026).
+                </li>
+
+                <li>
+                    <a href="https://x.com/MakkawiRetal/status/2123452206129254518" target="_blank" rel="noopener noreferrer">Train Your AI Booth</a> &ndash; Co-presented a Machine Learning booth with the Robotics &amp; AI Club at the Intilaqah exhibition, teaching ML basics through an interactive animal-recognition game (Nov 2026).
+                </li>
+
+                <li>
+                    <a href="https://x.com/MakkawiRetal/status/2115340497166229691" target="_blank" rel="noopener noreferrer">Click or Trick? Phishing Awareness Booth</a> &ndash; Ran a phishing-awareness booth during Cyber Week, with a repeat session added because of demand (Oct 2026).
+                </li>
+
+            </ul>
+
         </section>
 
         <!-- ===== LANGUAGES: simple list ===== -->
